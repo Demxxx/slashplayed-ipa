@@ -1,0 +1,11 @@
+# Solo l'IPA e il README vanno nel repo.
+slashplayed/
+build_slashplayed_ipa.sh
+*.log
+.DS_Store
+
+# Qualsiasi altra cosa non elencata qui viene ignorata.
+*
+!.gitignore
+!README.md
+!Slashplayed.ipa
