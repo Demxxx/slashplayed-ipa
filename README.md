@@ -21,10 +21,11 @@ contiene codice di Blizzard: il client del gioco viene scaricato dall'app al pri
 
 L'IPA non è firmata, quindi serve un programma che la firmi con il tuo Apple ID.
 
-1. **Sideloadly** (Mac o Windows): collega l'iPhone col cavo, trascina
+1. **Feather**: aggiungi l'URL diretto del file nella sezione delle sorgenti IPA,
+   poi installa. Feather firma con l'Apple ID già configurato nell'app.
+2. **Sideloadly** (Mac o Windows): collega l'iPhone col cavo, trascina
    `Slashplayed.ipa`, inserisci il tuo Apple ID e avvia.
-2. **AltStore**: stesso principio, serve il cavo la prima volta.
-3. **SideStore**: dopo la configurazione iniziale installa via Wi-Fi, senza cavo.
+3. **AltStore** o **SideStore**: stesso principio, serve il cavo la prima volta.
 
 Il cavo serve solo la prima volta, per installare e configurare il programma.
 Con un **Apple ID gratuito la firma dura 7 giorni**: dopo devi rifirmare l'app.
